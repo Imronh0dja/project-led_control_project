@@ -11,7 +11,7 @@
 
 CRGB leds[NUM_LEDS];
 
-const char* WIFI_SSID = "your_ssid";      // <-- set your WiFi SSID (or leave empty to force AP)
+const char* WIFI_SSID = "your_ssid";      // <-- set your WiFi SSID 
 const char* WIFI_PASS = "your_password";  // <-- set your WiFi password
 
 ESP8266WebServer server(80);
